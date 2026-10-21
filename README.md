@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Rohan Patil
 
-### 🚀 Aspiring Data Engineer | Azure | PySpark | Apache Spark | SQL
+### 🚀 Data Engineer | Azure | PySpark | Apache Spark | SQL
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Building+Scalable+Data+Pipelines;Azure+Data+Engineering;PySpark+%7C+Databricks+%7C+SQL;Always+Learning+Something+New" />
 
@@ -27,7 +27,7 @@
 
 # 💡 About Me
 
-🎓 Final Year Computer Engineering Student
+🎓 Computer Engineering graduate
 
 ☁️ Passionate about Cloud Data Engineering and Big Data
 
